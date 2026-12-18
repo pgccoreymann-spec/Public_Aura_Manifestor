@@ -27,6 +27,11 @@ MON:: Read Dostoyevsky and write a review of what you read.
 
 ## Explination
 Above are all the ways you can program the voice to update. DAILY is a command that repeats every day, every time you close and open you computer. The dates you see are specified updates that only occur on the specified date. The three letter days you see are updates that occur on the specified day.
+
+## Test
+```bash
+swift voice_unlock.swift
+To test script activate, logout, reopen
   
    4. ## Optional Support (Pay What You Want)
 The script is free to use. If it saves you time, you can leave an optional contribution here:
